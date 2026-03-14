@@ -13,19 +13,7 @@ public class Compute {
      * @return aとbの和
      */
     public static int myadd(int a, int b) {
-        if (a > 0 && b > 0)
-            return a + b;
-        if (a < 0 && b < 0)
-            return a + b;
-        if (a == 0)
-            return b;
-        if (b == 0)
-            return a;
-        if (a > 0 && b < 0 || a < 0 && b > 0) {
-            if (Math.abs(a) >= Math.abs(b))
-                return a + b;
-        }
-        return 0;
+        return a + b;
     }
 
     /**
@@ -36,8 +24,6 @@ public class Compute {
      * @return aとbの積
      */
     public static int mymult(int a, int b) {
-        if (a == 0 || b == 0)
-            return 0;
         return a * b;
     }
 }

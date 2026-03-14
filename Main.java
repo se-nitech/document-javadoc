@@ -24,23 +24,23 @@ public class Main {
         System.out.println(result);
 
         AddOrMult instance = new AddOrMult(Compute::myadd, Compute::mymult);
-        Integer result2 = instance.doOperation(a, b, c);
+        Integer result2 = instance.process(a, b, c);
         System.out.println(result2);
     }
 
     /**
      * aとbの和もしくは積を計算する
      *
-     * @param a 1つ目の引数
-     * @param b 2つ目の引数
-     * @param c "add"または"mult"
-     * @return a + b または a * b
+     * @param arg1 1つ目の引数
+     * @param arg2 2つ目の引数
+     * @param arg3 "add"または"mult"
+     * @return arg1 + arg2 または arg1 * arg2
      */
-    public static int mycompute(int a, int b, String c) {
-        if ("add".equals(c))
-            return Compute.myadd(a, b);
-        if ("mult".equals(c))
-            return Compute.mymult(a, b);
+    public static int mycompute(int arg1, int arg2, String arg3) {
+        if ("add".equals(arg3))
+            return Compute.myadd(arg1, arg2);
+        if ("mult".equals(arg3))
+            return Compute.mymult(arg1, arg2);
         return 0;
     }
 }

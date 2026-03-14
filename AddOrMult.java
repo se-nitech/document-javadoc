@@ -34,7 +34,7 @@ public class AddOrMult {
      * @param c "add"もしくは"mult"
      * @return a+b または a*b
      */
-    public Integer doOperation(int a, int b, String c) {
+    public Integer process(int a, int b, String c) {
         if ("add".equals(c))
             return add.apply(a, b);
         if ("mult".equals(c))
